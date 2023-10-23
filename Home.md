@@ -1,4 +1,5 @@
 # Template with explanation
+```
 {
   // door indexer. Put SDT on door to this zone
   "DimensionIndex": "Reality",
@@ -47,13 +48,22 @@
     }  
   }
 },
+```
+
+# Predefined warden event for adding open-door command on SDT
+```
 {
   "Trigger": 0,
   "Type": 1000, // event type
-  
   // Door indexer
   "DimensionIndex": 0,
   "Layer": 0,
   "LocalIndex": 1,
   "Delay": 0.0
-}\\WARDEN EVENT
+}
+```
+
+# Additional things to note:
+- `SDT` could be setup as uplink terminal as well (with aid of `ExtraObjectiveSetup`)
+- Reactor codes, terminal passwords could also be put on SDT as well (iirc.)
+- You can only put `SDT` on regular sec-door. Putting `SDT` on Apex, Bulkhead door won't work.
