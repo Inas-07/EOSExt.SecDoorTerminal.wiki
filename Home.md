@@ -1,0 +1,59 @@
+# Template with explanation
+{
+  // door indexer. Put SDT on door to this zone
+  "DimensionIndex": "Reality",
+  "LayerType": "MainLayer",
+  "LocalIndex": "Zone_1",
+
+  "StateSettings": {
+    // if the secdoor terminal is accessible when locked / unlocked 
+    "LockedStateSetting": { 
+      "AccessibleWhenLocked": false,
+      "AccessibleWhenUnlocked": true
+    },
+     
+    // acceptable value: "ALWAYS", "ON_UNLOCK", "ADDED_BY_WARDEN_EVENT"
+    // For "ADDED_BY_WARDEN_EVENT": you'll have to add the command by a predefined warden event. 
+    "OverrideCommandAccessibility": "ALWAYS", 
+
+    // acceptable value: // "Nothing", "AddOpenCommand", "OpenDoor" (for now this is prolly bugged)
+    "OnPuzzleSolved": "AddOpenCommand" 
+  },
+
+  // terminal settings, mostly same to vanilla terminal setting data
+  "TerminalSettings": {
+    "LocalLogFiles": [],  // same as vanilla 
+    "UniqueCommands": [], // same as vanilla
+    "PasswordData": { // same as terminal password setup as in vanilla LevelLayoutDB
+      "PasswordProtected": false,
+      "Password": "",
+      "PasswordHintText": "Password Required.",
+      "GeneratePassword": true,
+      "PasswordPartCount": 1,
+      "ShowPasswordLength": false,
+      "ShowPasswordPartPositions": true,
+      "TerminalZoneSelectionDatas": [
+        [
+          {
+            "DimensionIndex": "Reality", // NOTE: you can put password in other layer / dimension as well
+            "LayerType": "MainLayer",
+            "LocalIndex": "Zone_0",
+            "SeedType": "SessionSeed", 
+            "TerminalIndex": 0,
+            "StaticSeed": 0
+          }
+        ]
+      ]
+    }  
+  }
+},
+{
+  "Trigger": 0,
+  "Type": 1000, // event type
+  
+  // Door indexer
+  "DimensionIndex": 0,
+  "Layer": 0,
+  "LocalIndex": 1,
+  "Delay": 0.0
+}\\WARDEN EVENT
