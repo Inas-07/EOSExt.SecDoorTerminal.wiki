@@ -5,6 +5,11 @@
   "DimensionIndex": "Reality",
   "LayerType": "MainLayer",
   "LocalIndex": "Zone_1",
+ 
+  // ADDED in 1.1.0: 
+  // if set to non-empty string, then search for door added by plugin 'EOSExt_ExtraDoor'
+  // and put SDT to it
+  "FCDoorWorldEventObjectFilter": "", 
 
   "StateSettings": {
     // if the secdoor terminal is accessible when locked / unlocked 
