@@ -19,7 +19,7 @@
     },
      
     // acceptable value: "ALWAYS", "ON_UNLOCK", "ADDED_BY_WARDEN_EVENT"
-    // For "ADDED_BY_WARDEN_EVENT": you'll have to add the command by a predefined warden event. 
+    // For "ADDED_BY_WARDEN_EVENT": you'll have to add the command by the predefined warden event below. 
     "OverrideCommandAccessibility": "ALWAYS", 
 
     // acceptable value: // "Nothing", "AddOpenCommand", "OpenDoor" (for now this is prolly bugged)
@@ -60,10 +60,17 @@
 {
   "Trigger": 0,
   "Type": 1000, // event type
-  // Door indexer
+
+  // SDT is indexed by the same means as in finding door in SDT config file:
+  // Either by zone index, or by ExtraDoor name (FCDoorWorldEventObjectFilter)
+
+  // Door indexer (for regular door)
   "DimensionIndex": 0,
   "Layer": 0,
   "LocalIndex": 1,
+
+  // ExtraDoor name ('FCDoorWorldEventObjectFilter' in your config)
+  "WorldEventObjectFilter": "EXTRA_DOOR_WEFILTER", 
   "Delay": 0.0
 }
 ```
