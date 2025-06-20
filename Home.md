@@ -69,6 +69,7 @@
   "Layer": 0,
   "LocalIndex": 1,
 
+  // ADDED in 1.1.1
   // ExtraDoor name ('FCDoorWorldEventObjectFilter' in your config)
   "WorldEventObjectFilter": "EXTRA_DOOR_WEFILTER", 
   "Delay": 0.0
